@@ -6,6 +6,8 @@ Mainly to keep you a good game experience in Sven Co-op or any other GoldSrc bas
 
 Most of plugins are still compatible with vanilla GoldSrc engine. please check each plugin's doc for plugin compatibility.
 
+* Any new feature will be added into [HLND2T-DiligentGraphics](https://github.com/HLND2T/HLND2T-DiligentGraphics-Release-Candidate) instead of MetaHookSv, which is a complete successor.
+
 [中文README](README.zh-CN.md)
 
 ### Compatibility (metahook loader only)
@@ -23,12 +25,6 @@ Most of plugins are still compatible with vanilla GoldSrc engine. please check e
 [GitHub Release](https://github.com/MetaHookSv/MetaHookSv/releases)
 
 Download `MetaHookSv-windows-x86.7z`. It contains both normal and blob launchers.
-
-SteamScreenshots, BetterSpray and UtilHTTPClient_SteamAPI share `SteamAPIBridge.dll`
-under `metahook/dlls`. Its source is the `PluginLibs/SteamAPIBridge` submodule.
-Keep this DLL when deploying these consumers; retain the game's own `steam_api.dll`.
-The aggregate builds the bridge first and requires its pluginlibs option when a
-consumer is enabled. SteamAPI compatibility does not extend a plugin's engine-hook support.
 
 ## Risk of VAC ?
 
