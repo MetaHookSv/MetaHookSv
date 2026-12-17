@@ -6,7 +6,9 @@
 
 大部分插件都兼容原版GoldSrc引擎，具体每个插件的兼容性情况请逐个查阅插件文档。
 
-* 开发重心转移至 [HLND2T-DiligentGraphics](https://github.com/HLND2T/HLND2T-DiligentGraphics-Release-Candidate)，MetaHookSv不会再进行功能性更新。
+* MetaHookSv 处于维护模式，只提供错误修复和安全修复,不会再进行功能性更新。
+
+* 开发重心转移至 [HLND2T-DiligentGraphics](https://github.com/HLND2T/HLND2T-DiligentGraphics-Release-Candidate) ，它将会完全取代MetaHookSv。
 
 [英文README](README.md)
 
