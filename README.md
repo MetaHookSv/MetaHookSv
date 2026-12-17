@@ -6,7 +6,9 @@ Mainly to keep you a good game experience in Sven Co-op or any other GoldSrc bas
 
 Most of plugins are still compatible with vanilla GoldSrc engine. please check each plugin's doc for plugin compatibility.
 
-* Any new feature will be added into [HLND2T-DiligentGraphics](https://github.com/HLND2T/HLND2T-DiligentGraphics-Release-Candidate) instead of MetaHookSv, which is a complete successor.
+* MetaHookSv is in maintenance mode, only bug fix && security fix now.
+
+* Any new feature goes into [HLND2T-DiligentGraphics](https://github.com/HLND2T/HLND2T-DiligentGraphics-Release-Candidate), which will be a complete successor.
 
 [中文README](README.zh-CN.md)
 
